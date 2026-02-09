@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "controlmonth5",
+			"path": "."
+		},
+		{
+			"name": "controlmonth1",
+			"path": "../../controlmonth1"
+		}
+	],
+	"settings": {}
+}
